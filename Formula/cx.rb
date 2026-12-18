@@ -1,9 +1,9 @@
 class Cx < Formula
   desc "Fast multi-account switcher and quota dashboard for OpenAI Codex CLI"
   homepage "https://github.com/ecylmz/cx"
-  url "https://github.com/ecylmz/cx/archive/refs/tags/v0.11.0.tar.gz"
-  version "0.11.0"
-  sha256 "3ea06fdc5072de610845cd64be8734ee6c11016f1250843bad3531d3c955fa5e"
+  url "https://github.com/ecylmz/cx/archive/refs/tags/v0.12.0.tar.gz"
+  version "0.12.0"
+  sha256 "e4aac69e38fb7facc660dfef50e44195abbe65ee1058f3ea4f842a6a2e8022af"
   license "MIT"
 
   depends_on "go" => :build
